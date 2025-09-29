@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useEffect, useState } from 'react'
 
-type Theme = 'default' | 'celo' | 'solana' | 'base' | 'coinbase'
+type Theme = 'default' | 'celo' | 'solana' | 'base' | 'coinbase' | 'rightchain'
 
 type ThemeProviderProps = {
   children: React.ReactNode
@@ -35,7 +35,7 @@ export function ThemeProvider({
   useEffect(() => {
     const root = window.document.documentElement
 
-    root.classList.remove('default', 'celo', 'solana', 'base', 'coinbase')
+    root.classList.remove('default', 'celo', 'solana', 'base', 'coinbase', 'rightchain')
 
     root.classList.add(theme)
   }, [theme])
